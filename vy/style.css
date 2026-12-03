@@ -1,0 +1,27 @@
+body {
+    background-color:cornflowerblue;
+}
+
+img {
+    width: 300px;
+    border-style: ridge;
+    border-radius:20px;
+    border-color: rgb(192, 125, 125);
+}
+
+.sarah {
+    display: flex;
+    flex-direction:column;
+    align-items:center;
+    border-style:dotted;
+    margin: 8px;
+    padding: 8px;
+}
+
+.Vy {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    border-style: dashed;
+    border-color: white;
+}
