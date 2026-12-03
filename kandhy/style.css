@@ -1,0 +1,38 @@
+@font-face{
+    font-family: 'Bookmania Regular';
+    src: url('fonts/bookmania-regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap
+}
+
+body {
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+h1, h2 {
+    font-family: 'Just Another Hand';
+    font-size: 50px;
+    color: green;
+}
+
+p {
+    font-family: 'caveat';
+    font-size: 30px;
+}
+
+li {
+    list-style-position: inside;
+    font-family: 'Bookmania Regular';
+}
+
+img {
+    border-radius: 12.5%;
+    border-style: dotted;
+}
+
+.mug {
+    border-style: groove;
+}
